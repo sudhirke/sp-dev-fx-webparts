@@ -1,38 +1,32 @@
 {
   "extends": "./node_modules/@microsoft/spfx-web-build-rig/profiles/default/tsconfig-base.json",
-"compilerOptions": {
+  "compilerOptions": {
     "target": "es2017",
-    "forceConsistentCasingInFileNames": true,
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
+    "moduleResolution": "bundler",
     "jsx": "react",
     "declaration": true,
     "sourceMap": true,
     "experimentalDecorators": true,
     "skipLibCheck": true,
     "inlineSources": false,
+    "forceConsistentCasingInFileNames": true,
     "noImplicitAny": true,
     "typeRoots": [
       "./node_modules/@types",
       "./node_modules/@microsoft"
     ],
-    "types": [
-      "webpack-env"
-    ],
+    "types": ["webpack-env"],
     "lib": [
       "es2016",
-      "es2019", 
+      "es2019",
       "es5",
       "dom",
       "es2015.collection",
       "es2015.promise"
     ]
   },
-  "include": [
-    "src/**/*.ts",
-    "src/**/*.tsx"
-  ],
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
   "watchOptions": {
-    "excludeDirectories": ["**/teams","**/temp/copilot"]
+    "excludeDirectories": ["**/teams", "**/temp/copilot"]
   }
 }
