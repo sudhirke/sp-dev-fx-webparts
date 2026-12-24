@@ -1,4 +1,5 @@
-@import '~@fluentui/react/dist/sass/References.scss';
+@import 'pkg:@fluentui/react/dist/sass/References.scss';
+
 ::global {
   * {
     outline: none !important

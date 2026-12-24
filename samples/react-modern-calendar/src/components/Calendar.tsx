@@ -38,9 +38,9 @@ export const Calendar: React.FunctionComponent<ICalendarProps> = (
     };
   }, [hasTeamsContext]);
 
-  const fallbackRender = React.useCallback(({ error, resetErrorBoundary }) => {
-    console.error(`[Calendar:Error: ${error.message}`);
-    return <ShowError message={error.message}>{null}</ShowError>;
+  const fallbackRender = React.useCallback(({ error }: { error: string | null }) => {
+    console.error(`[Calendar:Error: ${error}`);
+    return <ShowError message={error?error:''}></ShowError>;
   }, []);
 
   if (!fui9Theme) return null;

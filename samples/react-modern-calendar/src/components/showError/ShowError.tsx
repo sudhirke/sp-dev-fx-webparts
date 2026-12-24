@@ -10,6 +10,8 @@ import { styles } from './styles';
 
 interface IErrorDisplayProps {
   message: string;
+  children?: React.ReactNode;
+
 }
 
 export const ShowError: React.FC<IErrorDisplayProps> = ({ message }: IErrorDisplayProps) => {
